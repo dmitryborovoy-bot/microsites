@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://truck-safe-insure.com/sitemap.xml

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SaferInsure Audit | Free DOT Compliance + Insurance Audit Checklist</title>
+<meta name="description" content="Free 30-point DOT audit and insurance readiness checklist for owner-operators. Score your readiness, see how it impacts your premium, and download the printable version." />
+<meta name="keywords" content="DOT audit checklist, FMCSA compliance, owner-operator audit, trucking insurance audit, mock DOT audit" />
+<link rel="canonical" href="https://trucksaferinsure.com/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="SaferInsure Audit — Free DOT Compliance Checklist" />
+<meta property="og:description" content="Pass your next DOT audit. Save thousands on insurance. 30-point checklist, instant readiness score." />
+<meta property="og:url" content="https://trucksaferinsure.com/" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  .gradient-burgundy { background: linear-gradient(135deg, #be123c 0%, #9f1239 50%, #7f1d1d 100%); }
+  .checkitem { transition: background 0.15s; }
+  .checkitem:has(input:checked) { background: #fef2f2; }
+  .checkitem:has(input:checked) label { text-decoration: line-through; color: #6b7280; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .chev { transform: rotate(180deg); }
+  .chev { transition: transform 0.2s; }
+  .meter { transition: width 0.4s ease, background 0.4s ease; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://trucksaferinsure.com/#app",
+      "name": "SaferInsure Audit",
+      "url": "https://trucksaferinsure.com/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "description": "Interactive 30-point DOT compliance and insurance readiness checklist for owner-operators.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://trucksaferinsure.com/#service",
+      "name": "DOT Audit Readiness Check",
+      "description": "Free self-service compliance audit checklist with insurance impact scoring.",
+      "serviceType": "Compliance and Insurance Audit",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "about": {
+        "@type": "Thing",
+        "name": "Department of Transportation audit",
+        "sameAs": "https://en.wikipedia.org/wiki/Federal_Motor_Carrier_Safety_Administration"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "SaferInsure Audit",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "SafeBridge Insurance",
+          "url": "https://safebridgeinsurance.com/",
+          "telephone": "+1-315-871-0833",
+          "email": "info@safebridgeinsurance.com"
+        }
+      },
+      "sameAs": [
+        "https://safebridgeinsurance.com/",
+        "https://www.wikidata.org/wiki/Q139585491"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://trucksaferinsure.com/#howto",
+      "name": "How to Pass Your DOT Audit",
+      "description": "Five steps to prepare for an FMCSA compliance audit and lower your insurance premium.",
+      "totalTime": "P14D",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Audit your vehicle records", "text": "Pull annual inspection reports, DVIRs, and maintenance logs for every truck. Confirm each unit has 12 months of clean documentation." },
+        { "@type": "HowToStep", "position": 2, "name": "Review driver qualification files", "text": "Each driver needs an application, MVR (annual), medical card, road test, and Clearinghouse query. Missing one item is a violation." },
+        { "@type": "HowToStep", "position": 3, "name": "Confirm hours-of-service compliance", "text": "Pull six months of ELD logs. Look for falsifications, missing certifications, and personal-conveyance abuse." },
+        { "@type": "HowToStep", "position": 4, "name": "Verify drug & alcohol program", "text": "Confirm consortium enrollment, random testing rates, supervisor training, and Clearinghouse registration." },
+        { "@type": "HowToStep", "position": 5, "name": "Update insurance and filings", "text": "Confirm Form E (or BMC-91) on file with FMCSA, current declarations page, and any required state filings." }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="bg-rose-50 text-slate-900">
+
+<header class="bg-white border-b border-rose-200 sticky top-0 z-50 shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2">
+      <div class="w-9 h-9 rounded-lg gradient-burgundy flex items-center justify-center text-white font-bold">SA</div>
+      <span class="font-bold text-lg text-slate-900">SaferInsure <span class="text-rose-700">Audit</span></span>
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#checklist" class="text-slate-700 hover:text-rose-700">Checklist</a>
+      <a href="#score" class="text-slate-700 hover:text-rose-700">Score</a>
+      <a href="#partner" class="text-slate-700 hover:text-rose-700">Mock Audit</a>
+      <a href="#faq" class="text-slate-700 hover:text-rose-700">FAQ</a>
+    </nav>
+    <a href="tel:+13158710833" class="hidden sm:inline-block text-sm font-semibold text-rose-700">(315) 871-0833</a>
+  </div>
+</header>
+
+<section class="gradient-burgundy text-white py-20 px-4">
+  <div class="max-w-5xl mx-auto text-center">
+    <span class="inline-block px-4 py-1 bg-white/20 rounded-full text-sm font-medium mb-6">Free Compliance Tool</span>
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">Pass your next DOT audit.<br /><span class="text-yellow-200">Save thousands on insurance.</span></h1>
+    <p class="text-xl md:text-2xl text-rose-100 mb-8 max-w-3xl mx-auto">A 30-point self-audit owner-operators can complete in 20 minutes. See your readiness score and find out what it means for your premium.</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#checklist" class="bg-white text-rose-700 px-8 py-4 rounded-lg font-bold hover:bg-rose-50 transition shadow-lg">Start the Checklist</a>
+      <a href="https://safebridgeinsurance.com/en/quote" class="bg-rose-900/40 backdrop-blur border-2 border-white text-white px-8 py-4 rounded-lg font-bold hover:bg-rose-900/60 transition">Reduce Your Premium</a>
+    </div>
+    <p class="mt-6 text-sm text-rose-100">Saved automatically in your browser. No sign-up. No spam.</p>
+  </div>
+</section>
+
+<section id="score" class="py-12 px-4 bg-white border-b-4 border-rose-100">
+  <div class="max-w-3xl mx-auto">
+    <div class="bg-gradient-to-br from-rose-50 to-amber-50 border-2 border-rose-200 rounded-2xl p-6 md:p-8 text-center">
+      <p class="text-sm font-semibold text-rose-700 uppercase tracking-wide mb-2">Your Readiness Score</p>
+      <div class="text-6xl md:text-7xl font-extrabold text-slate-900"><span id="scoreNum">0</span><span class="text-3xl text-slate-500">/30</span></div>
+      <div class="mt-4 h-3 w-full bg-slate-200 rounded-full overflow-hidden">
+        <div id="scoreMeter" class="meter h-full w-0 bg-rose-600"></div>
+      </div>
+      <p id="scoreLabel" class="mt-4 text-lg font-semibold text-rose-700">Start checking items below to see your score.</p>
+    </div>
+  </div>
+</section>
+
+<section id="checklist" class="py-16 px-4 bg-rose-50">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">30-Point Compliance Checklist</h2>
+    <p class="text-center text-slate-600 mb-10">Tick what you have. Your progress is saved in this browser.</p>
+
+    <div class="space-y-6">
+
+      <div class="bg-white rounded-2xl border border-rose-200 overflow-hidden">
+        <div class="gradient-burgundy text-white px-6 py-4">
+          <h3 class="text-xl font-bold">Vehicles (8 items)</h3>
+        </div>
+        <ul class="divide-y divide-slate-100" id="vehicles">
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="v1" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Annual DOT inspection on file for every truck and trailer</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="v2" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Daily DVIRs for the last 12 months</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="v3" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Preventive maintenance records (oil, brakes, tires) by VIN</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="v4" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Repair invoices retained for 12 months minimum</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="v5" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Current registration and IRP/apportioned plates</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="v6" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">DOT and MC numbers visible on both sides of each tractor</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="v7" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Working ELD installed and connected for every commercial unit</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="v8" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Tire condition and brake adjustments verified within last 90 days</label></li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-rose-200 overflow-hidden">
+        <div class="gradient-burgundy text-white px-6 py-4">
+          <h3 class="text-xl font-bold">Drivers (8 items)</h3>
+        </div>
+        <ul class="divide-y divide-slate-100" id="drivers">
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="d1" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Driver application on file for every driver</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="d2" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Annual MVR pulled and reviewed</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="d3" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Current DOT medical card / long form</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="d4" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Pre-employment drug test result on file</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="d5" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Random drug & alcohol testing program enrollment</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="d6" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">FMCSA Clearinghouse registered and queries run</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="d7" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Road test certificate completed in-house or transferred</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="d8" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Annual driver review (3 years for new hires) signed</label></li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-rose-200 overflow-hidden">
+        <div class="gradient-burgundy text-white px-6 py-4">
+          <h3 class="text-xl font-bold">Records & Operations (8 items)</h3>
+        </div>
+        <ul class="divide-y divide-slate-100" id="records">
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="r1" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">ELD records for the last 6 months exportable on demand</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="r2" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Supporting documents (BOLs, fuel receipts) cross-referenced with logs</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="r3" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Accident register maintained (even if zero accidents)</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="r4" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">IFTA returns filed quarterly and reconciled</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="r5" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">UCR registration current for the year</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="r6" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">BOC-3 (process agent) on file with FMCSA</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="r7" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">MCS-150 biennial update submitted on schedule</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="r8" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Written safety policy + supervisor training documented</label></li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-rose-200 overflow-hidden">
+        <div class="gradient-burgundy text-white px-6 py-4">
+          <h3 class="text-xl font-bold">Insurance (6 items)</h3>
+        </div>
+        <ul class="divide-y divide-slate-100" id="insurance">
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="i1" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Primary liability ($750K minimum, $1M+ for hazmat) active</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="i2" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Cargo insurance matches the freight you actually haul</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="i3" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Form E / BMC-91 filed with FMCSA</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="i4" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Bobtail or Non-Trucking Liability if leased to a carrier</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="i5" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Workers' comp or Occupational Accident for every driver</label></li>
+          <li class="checkitem flex items-start gap-3 px-6 py-3"><input type="checkbox" data-key="i6" class="mt-1 w-5 h-5 accent-rose-600" /><label class="flex-1 text-slate-700">Declarations page reviewed within the last 12 months</label></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-16 px-4 bg-white">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">What This Means for Your Insurance</h2>
+    <p class="text-center text-slate-600 mb-12">Your DOT readiness directly impacts what underwriters quote you.</p>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-6">
+        <div class="text-4xl font-bold text-emerald-700 mb-2">25-30</div>
+        <div class="text-emerald-800 font-bold uppercase tracking-wide text-sm mb-3">Green — Audit Ready</div>
+        <p class="text-slate-700 mb-4">You're DOT-ready. Underwriters see clean files and reward you.</p>
+        <p class="text-sm font-semibold text-emerald-700">Estimated rate impact: <span class="text-lg">-10% to -20%</span></p>
+      </div>
+      <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-6">
+        <div class="text-4xl font-bold text-amber-700 mb-2">15-24</div>
+        <div class="text-amber-800 font-bold uppercase tracking-wide text-sm mb-3">Yellow — Gaps to Close</div>
+        <p class="text-slate-700 mb-4">You'd survive an audit, but expect citations. Insurance is standard market.</p>
+        <p class="text-sm font-semibold text-amber-700">Estimated rate impact: <span class="text-lg">Baseline</span></p>
+      </div>
+      <div class="bg-rose-50 border-2 border-rose-300 rounded-2xl p-6">
+        <div class="text-4xl font-bold text-rose-700 mb-2">0-14</div>
+        <div class="text-rose-800 font-bold uppercase tracking-wide text-sm mb-3">Red — High Risk</div>
+        <p class="text-slate-700 mb-4">Major exposure. Carriers may decline or push you into the surplus market.</p>
+        <p class="text-sm font-semibold text-rose-700">Estimated rate impact: <span class="text-lg">+25% to +60%</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="partner" class="py-16 px-4 bg-rose-50">
+  <div class="max-w-4xl mx-auto">
+    <div class="bg-white rounded-2xl border-2 border-rose-200 p-8 md:p-12">
+      <div class="text-center">
+        <span class="inline-block px-3 py-1 bg-rose-100 text-rose-700 rounded-full text-xs font-bold uppercase tracking-wide mb-4">Compliance Partner</span>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Get a Real Mock DOT Audit</h2>
+        <p class="text-lg text-slate-700 mb-6 max-w-2xl mx-auto">Self-scoring is a great start. For a deep, line-by-line audit of every driver and vehicle file, we recommend our compliance partner — TruckerNavi runs full mock audits with the same checklist DOT investigators use.</p>
+        <a href="https://truckernavi.com" target="_blank" rel="noopener" class="inline-block bg-rose-700 text-white px-8 py-4 rounded-lg font-bold hover:bg-rose-800 transition shadow-lg">Visit TruckerNavi for Mock Audit</a>
+        <p class="mt-4 text-sm text-slate-500">Independent compliance partner. Mock audit reports are accepted by most insurance underwriters as evidence of good standing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="py-16 px-4 bg-white">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+    <div class="space-y-3">
+      <details class="bg-rose-50 rounded-xl p-5 border border-rose-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>Is a higher score guaranteed to lower my premium?</span>
+          <span class="chev text-rose-700">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">Underwriters look at many factors — CSA scores, accident history, equipment, driver experience. A clean compliance file is one of the strongest. Most owner-operators who go from "yellow" to "green" see double-digit savings at renewal.</p>
+      </details>
+      <details class="bg-rose-50 rounded-xl p-5 border border-rose-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>How long does a real DOT audit take?</span>
+          <span class="chev text-rose-700">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">A New Entrant Safety Audit typically takes 1-3 hours, often performed remotely. A Compliance Review (the deeper kind) can take 1-2 full days on-site, and the investigator will request 6-12 months of records.</p>
+      </details>
+      <details class="bg-rose-50 rounded-xl p-5 border border-rose-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>What's the most common audit failure?</span>
+          <span class="chev text-rose-700">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">Drug & alcohol program gaps. Specifically: missing pre-employment tests, no Clearinghouse query, and inadequate random testing rates. These are easy to fix but cause an outsized number of failures.</p>
+      </details>
+      <details class="bg-rose-50 rounded-xl p-5 border border-rose-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>Are my checklist answers stored anywhere?</span>
+          <span class="chev text-rose-700">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">Only in your browser, using localStorage. We don't have a database, no account, no tracking. Clear your browser data and the score resets.</p>
+      </details>
+      <details class="bg-rose-50 rounded-xl p-5 border border-rose-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>Can SafeBridge actually re-quote me at a lower rate?</span>
+          <span class="chev text-rose-700">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">If your operation has improved (clean MVRs, good CSA, no claims), yes — there's almost always room to shop. SafeBridge represents 30+ commercial trucking carriers and can quote in minutes. Call (315) 871-0833.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 px-4 gradient-burgundy text-white">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Reduce Your Premium?</h2>
+    <p class="text-xl text-rose-100 mb-8">Strong compliance plus the right carrier can cut your insurance bill significantly. Get a free quote — no obligation.</p>
+    <a href="https://safebridgeinsurance.com/en/quote" class="inline-block bg-white text-rose-700 px-10 py-4 rounded-lg font-bold hover:bg-rose-50 transition shadow-lg">Reduce Your Premium</a>
+    <p class="mt-4 text-sm text-rose-100">Or call (315) 871-0833 — Mon-Fri 9am-7pm ET.</p>
+  </div>
+</section>
+
+<footer class="bg-slate-900 text-slate-400 py-12 px-4">
+  <div class="max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <div class="flex items-center gap-2 mb-3">
+          <div class="w-9 h-9 rounded-lg gradient-burgundy flex items-center justify-center text-white font-bold">SA</div>
+          <span class="font-bold text-white text-lg">SaferInsure Audit</span>
+        </div>
+        <p class="text-sm">Free DOT compliance and insurance audit checklist for owner-operators.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-3">Resources</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#checklist" class="hover:text-rose-400">30-Point Checklist</a></li>
+          <li><a href="#score" class="hover:text-rose-400">Readiness Score</a></li>
+          <li><a href="https://truckernavi.com" target="_blank" rel="noopener" class="hover:text-rose-400">Mock DOT Audit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-3">Contact</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="tel:+13158710833" class="hover:text-rose-400">(315) 871-0833</a></li>
+          <li><a href="mailto:info@safebridgeinsurance.com" class="hover:text-rose-400">info@safebridgeinsurance.com</a></li>
+          <li><a href="https://safebridgeinsurance.com/" class="hover:text-rose-400">safebridgeinsurance.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 pt-6 text-sm text-center">
+      <p>&copy; 2026 SaferInsure Audit, an educational tool by SafeBridge Insurance. Not legal or compliance advice.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const KEY = 'saferinsure_audit_v1';
+const boxes = document.querySelectorAll('input[type="checkbox"][data-key]');
+const TOTAL = boxes.length;
+
+function loadState() {
+  try {
+    const data = JSON.parse(localStorage.getItem(KEY) || '{}');
+    boxes.forEach(b => { if (data[b.dataset.key]) b.checked = true; });
+  } catch(e) {}
+}
+function saveState() {
+  const data = {};
+  boxes.forEach(b => { if (b.checked) data[b.dataset.key] = 1; });
+  localStorage.setItem(KEY, JSON.stringify(data));
+}
+function updateScore() {
+  let n = 0;
+  boxes.forEach(b => { if (b.checked) n++; });
+  document.getElementById('scoreNum').textContent = n;
+  const meter = document.getElementById('scoreMeter');
+  const pct = Math.round((n/TOTAL)*100);
+  meter.style.width = pct + '%';
+  let label, color;
+  if (n >= 25) { label = 'Green — Audit Ready. Premium savings likely.'; color = '#059669'; }
+  else if (n >= 15) { label = 'Yellow — Gaps to close before your next audit.'; color = '#d97706'; }
+  else if (n > 0)   { label = 'Red — High audit risk. Premiums likely elevated.'; color = '#be123c'; }
+  else              { label = 'Start checking items below to see your score.'; color = '#be123c'; }
+  meter.style.background = color;
+  document.getElementById('scoreLabel').textContent = label;
+  document.getElementById('scoreLabel').style.color = color;
+}
+boxes.forEach(b => b.addEventListener('change', () => { saveState(); updateScore(); }));
+loadState();
+updateScore();
+</script>
+</body>
+</html>

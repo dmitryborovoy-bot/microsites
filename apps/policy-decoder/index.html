@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TruckPolicy Decoder | Read Your Commercial Truck Insurance Policy in Plain English</title>
+<meta name="description" content="Decode your commercial truck insurance policy in plain English. Free interactive glossary of 30+ insurance terms, common policy traps, and a downloadable cheat sheet for owner-operators." />
+<meta name="keywords" content="commercial truck insurance terms, policy decoder, bobtail insurance, NTL, trailer interchange, insurance glossary trucking" />
+<link rel="canonical" href="https://trucksafeinsure.net/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="TruckPolicy Decoder — Read Your Policy Like a Pro" />
+<meta property="og:description" content="Free tool that translates commercial truck insurance jargon into plain English." />
+<meta property="og:url" content="https://trucksafeinsure.net/" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  .gradient-purple { background: linear-gradient(135deg, #7c3aed 0%, #a855f7 50%, #c084fc 100%); }
+  .term-card { transition: all 0.2s ease; }
+  .term-card:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(124, 58, 237, 0.15); }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .chev { transform: rotate(180deg); }
+  .chev { transition: transform 0.2s; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://trucksafeinsure.net/#app",
+      "name": "TruckPolicy Decoder",
+      "url": "https://trucksafeinsure.net/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "description": "Interactive glossary that decodes commercial truck insurance policy terms into plain English.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "about": { "@type": "Thing", "name": "Insurance policy" },
+      "provider": {
+        "@type": "Organization",
+        "name": "TruckPolicy Decoder",
+        "url": "https://trucksafeinsure.net/",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "SafeBridge Insurance",
+          "url": "https://safebridgeinsurance.com/",
+          "telephone": "+1-315-871-0833",
+          "email": "info@safebridgeinsurance.com"
+        }
+      },
+      "sameAs": [
+        "https://safebridgeinsurance.com/",
+        "https://www.wikidata.org/wiki/Q139585491",
+        "https://github.com/dmitryborovoy-bot/russian-insurance-glossary"
+      ]
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://trucksafeinsure.net/#glossary",
+      "name": "Commercial Truck Insurance Glossary",
+      "hasDefinedTerm": [
+        { "@type": "DefinedTerm", "name": "Bobtail Insurance", "description": "Coverage for a tractor when it is operated without a trailer attached, typically outside of a motor carrier's dispatch." },
+        { "@type": "DefinedTerm", "name": "Cargo Insurance", "description": "Coverage that pays for loss or damage to the freight being hauled by the truck." },
+        { "@type": "DefinedTerm", "name": "Deductible", "description": "The amount the insured must pay out of pocket before the insurance company pays a claim." },
+        { "@type": "DefinedTerm", "name": "Non-Trucking Liability (NTL)", "description": "Liability coverage for an owner-operator when the truck is being used for non-business purposes and not under dispatch." },
+        { "@type": "DefinedTerm", "name": "Trailer Interchange", "description": "Coverage for physical damage to a non-owned trailer being pulled under a written interchange agreement." },
+        { "@type": "DefinedTerm", "name": "Comprehensive", "description": "Physical damage coverage for non-collision losses such as fire, theft, vandalism, hail, and falling objects." },
+        { "@type": "DefinedTerm", "name": "Collision", "description": "Physical damage coverage for losses resulting from the truck colliding with another vehicle or object." },
+        { "@type": "DefinedTerm", "name": "Underinsured Motorist (UIM)", "description": "Coverage that pays when an at-fault driver does not have enough liability insurance to cover the damages." },
+        { "@type": "DefinedTerm", "name": "Primary Liability", "description": "Mandatory federal coverage that pays for bodily injury and property damage to others when the trucker is at fault." },
+        { "@type": "DefinedTerm", "name": "MCS-90", "description": "An endorsement required by the FMCSA that guarantees public payment for certain types of accidents involving for-hire motor carriers." },
+        { "@type": "DefinedTerm", "name": "Reefer Breakdown", "description": "Coverage for cargo loss caused by mechanical failure of a refrigeration unit on a temperature-controlled trailer." },
+        { "@type": "DefinedTerm", "name": "Stated Value", "description": "An agreed-upon dollar amount used to determine physical damage payout, often less than actual cash value." }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+<header class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2">
+      <div class="w-9 h-9 rounded-lg gradient-purple flex items-center justify-center text-white font-bold">TD</div>
+      <span class="font-bold text-lg text-slate-900">TruckPolicy <span class="text-purple-600">Decoder</span></span>
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <a href="#decoder" class="text-slate-700 hover:text-purple-600">Decoder</a>
+      <a href="#top-terms" class="text-slate-700 hover:text-purple-600">Top Terms</a>
+      <a href="#traps" class="text-slate-700 hover:text-purple-600">Policy Traps</a>
+      <a href="#faq" class="text-slate-700 hover:text-purple-600">FAQ</a>
+    </nav>
+    <a href="tel:+13158710833" class="hidden sm:inline-block text-sm font-semibold text-purple-700">(315) 871-0833</a>
+  </div>
+</header>
+
+<section class="gradient-purple text-white py-20 px-4">
+  <div class="max-w-5xl mx-auto text-center">
+    <span class="inline-block px-4 py-1 bg-white/20 rounded-full text-sm font-medium mb-6">Free Educational Tool</span>
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">Read your policy like a pro</h1>
+    <p class="text-xl md:text-2xl text-purple-100 mb-8 max-w-3xl mx-auto">Decode your commercial truck insurance policy in plain English. No more confusing jargon, no more surprise denials.</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#decoder" class="bg-white text-purple-700 px-8 py-4 rounded-lg font-bold hover:bg-purple-50 transition shadow-lg">Decode a Term</a>
+      <a href="https://safebridgeinsurance.com/en/contact" class="bg-purple-900/40 backdrop-blur border-2 border-white text-white px-8 py-4 rounded-lg font-bold hover:bg-purple-900/60 transition">Get Your Policy Reviewed Free</a>
+    </div>
+    <p class="mt-6 text-sm text-purple-100">30+ terms decoded. Updated quarterly. 100% free.</p>
+  </div>
+</section>
+
+<section id="decoder" class="py-16 px-4 bg-white">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">Interactive Term Decoder</h2>
+    <p class="text-center text-slate-600 mb-10">Pick a term and get the plain-English meaning instantly.</p>
+
+    <div class="bg-purple-50 border-2 border-purple-200 rounded-2xl p-6 md:p-8">
+      <label class="block text-sm font-semibold text-purple-900 mb-2">Choose a policy term:</label>
+      <select id="termSelect" class="w-full p-4 rounded-lg border-2 border-purple-300 bg-white text-lg font-medium focus:outline-none focus:border-purple-600">
+        <option value="">— Select a term —</option>
+        <option value="bobtail">Bobtail Insurance</option>
+        <option value="cargo">Cargo Insurance</option>
+        <option value="deductible">Deductible</option>
+        <option value="ntl">Non-Trucking Liability (NTL)</option>
+        <option value="ti">Trailer Interchange</option>
+        <option value="comp">Comprehensive</option>
+        <option value="coll">Collision</option>
+        <option value="uim">Underinsured Motorist</option>
+        <option value="primary">Primary Liability</option>
+        <option value="mcs90">MCS-90</option>
+        <option value="reefer">Reefer Breakdown</option>
+        <option value="stated">Stated Value</option>
+        <option value="acv">Actual Cash Value (ACV)</option>
+        <option value="agreed">Agreed Value</option>
+        <option value="bi">Bodily Injury Liability</option>
+        <option value="pd">Property Damage Liability</option>
+        <option value="general">General Liability</option>
+        <option value="occupational">Occupational Accident</option>
+        <option value="med">Medical Payments</option>
+        <option value="pip">PIP (Personal Injury Protection)</option>
+        <option value="endorsement">Endorsement</option>
+        <option value="rider">Rider</option>
+        <option value="exclusion">Exclusion</option>
+        <option value="declarations">Declarations Page</option>
+        <option value="loss">Loss Payee</option>
+        <option value="additional">Additional Insured</option>
+        <option value="csl">Combined Single Limit (CSL)</option>
+        <option value="split">Split Limits</option>
+        <option value="aggregate">Aggregate Limit</option>
+        <option value="subrogation">Subrogation</option>
+        <option value="filing">Form E / Form H Filing</option>
+        <option value="boc3">BOC-3</option>
+      </select>
+      <div id="termResult" class="mt-6 p-6 bg-white rounded-lg border border-purple-200 hidden">
+        <h3 id="termTitle" class="text-2xl font-bold text-purple-700 mb-3"></h3>
+        <p id="termDef" class="text-slate-700 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="top-terms" class="py-16 px-4 bg-slate-50">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">Most-Decoded Terms</h2>
+    <p class="text-center text-slate-600 mb-12">The 10 terms truckers ask about the most.</p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">1.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">Bobtail</h3>
+        <p class="text-sm text-slate-600">Liability when you drive your tractor without a trailer, off-dispatch.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">2.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">Cargo</h3>
+        <p class="text-sm text-slate-600">Pays for damaged or lost freight you were hauling.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">3.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">Deductible</h3>
+        <p class="text-sm text-slate-600">What you pay out of pocket before insurance kicks in.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">4.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">NTL</h3>
+        <p class="text-sm text-slate-600">Non-Trucking Liability — covers personal use of the truck.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">5.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">Trailer Interchange</h3>
+        <p class="text-sm text-slate-600">Covers damage to a trailer you don't own but pull under contract.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">6.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">Comprehensive</h3>
+        <p class="text-sm text-slate-600">Damage from fire, theft, hail — anything that isn't a crash.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">7.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">Collision</h3>
+        <p class="text-sm text-slate-600">Damage to your truck from hitting something.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">8.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">Underinsured (UIM)</h3>
+        <p class="text-sm text-slate-600">Covers you when the at-fault driver doesn't have enough insurance.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">9.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">Primary Liability</h3>
+        <p class="text-sm text-slate-600">Federally required coverage for damage you cause to others.</p>
+      </div>
+      <div class="term-card bg-white p-6 rounded-xl border border-slate-200">
+        <div class="text-3xl mb-2">10.</div>
+        <h3 class="text-lg font-bold text-purple-700 mb-2">MCS-90</h3>
+        <p class="text-sm text-slate-600">FMCSA endorsement that guarantees public payment for accidents.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="traps" class="py-16 px-4 bg-white">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">5 Common Policy Traps</h2>
+    <p class="text-center text-slate-600 mb-12">Read the fine print before you sign.</p>
+
+    <div class="space-y-5">
+      <div class="bg-purple-50 border-l-4 border-purple-600 rounded-r-xl p-6">
+        <h3 class="font-bold text-lg text-purple-900 mb-2">Trap 1: Radius restrictions</h3>
+        <p class="text-slate-700">Many policies cap coverage to a 300- or 500-mile radius from your terminal. Cross that line and you may be uninsured. Always confirm radius matches your real lanes.</p>
+      </div>
+      <div class="bg-purple-50 border-l-4 border-purple-600 rounded-r-xl p-6">
+        <h3 class="font-bold text-lg text-purple-900 mb-2">Trap 2: Commodity exclusions</h3>
+        <p class="text-slate-700">Hazmat, refrigerated, livestock, autos, or alcohol are often excluded by default. If you haul anything outside "general freight," you need explicit endorsements.</p>
+      </div>
+      <div class="bg-purple-50 border-l-4 border-purple-600 rounded-r-xl p-6">
+        <h3 class="font-bold text-lg text-purple-900 mb-2">Trap 3: Driver schedule</h3>
+        <p class="text-slate-700">Coverage usually applies only to drivers listed on your policy. Add a new driver and forget to file? A claim can be denied. Update the schedule before they touch the wheel.</p>
+      </div>
+      <div class="bg-purple-50 border-l-4 border-purple-600 rounded-r-xl p-6">
+        <h3 class="font-bold text-lg text-purple-900 mb-2">Trap 4: Cargo sub-limits</h3>
+        <p class="text-slate-700">Your $100K cargo policy may have a $5K sub-limit on electronics or $10K on temperature-controlled items. The headline number isn't the whole story.</p>
+      </div>
+      <div class="bg-purple-50 border-l-4 border-purple-600 rounded-r-xl p-6">
+        <h3 class="font-bold text-lg text-purple-900 mb-2">Trap 5: Bobtail vs. NTL confusion</h3>
+        <p class="text-slate-700">If you lease to a carrier, their primary policy stops the moment you go off-dispatch. NTL or bobtail coverage fills that gap — but only one of them, and only in specific situations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 px-4 gradient-purple text-white">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">Glossary Cheat Sheet</h2>
+    <p class="text-xl text-purple-100 mb-8">Download our printable insurance glossary — useful at the kitchen table, the truck stop, or in the broker's office.</p>
+    <a href="https://github.com/dmitryborovoy-bot/russian-insurance-glossary/releases" target="_blank" rel="noopener" class="inline-block bg-white text-purple-700 px-8 py-4 rounded-lg font-bold hover:bg-purple-50 transition shadow-lg">Download Cheat Sheet (PDF)</a>
+    <p class="mt-4 text-sm text-purple-100">Open-source, free to share, English + Russian terms.</p>
+  </div>
+</section>
+
+<section id="faq" class="py-16 px-4 bg-slate-50">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+    <div class="space-y-3">
+      <details class="bg-white rounded-xl p-5 border border-slate-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>Is this tool actually free?</span>
+          <span class="chev text-purple-600">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">Yes. The decoder, the glossary cheat sheet, and the policy review through SafeBridge are all free. We make money when truckers come to us for actual coverage — not for explanations.</p>
+      </details>
+      <details class="bg-white rounded-xl p-5 border border-slate-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>I already have a policy. Can you check it?</span>
+          <span class="chev text-purple-600">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">Absolutely. Send your declarations page to info@safebridgeinsurance.com or call (315) 871-0833. A licensed agent will explain every line in plain English and flag any gaps.</p>
+      </details>
+      <details class="bg-white rounded-xl p-5 border border-slate-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>Why does my agent use so many acronyms?</span>
+          <span class="chev text-purple-600">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">Insurance has a long, regulated vocabulary — much of it tied to ISO forms and FMCSA rules. The acronyms are precise, but they're rarely explained well. That's exactly why this tool exists.</p>
+      </details>
+      <details class="bg-white rounded-xl p-5 border border-slate-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>What's the difference between Bobtail and NTL?</span>
+          <span class="chev text-purple-600">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">Bobtail covers liability when you drive the tractor without a trailer. NTL covers liability when you drive for personal reasons (groceries, weekend trips). They overlap, but you usually need one or the other if you lease to a carrier.</p>
+      </details>
+      <details class="bg-white rounded-xl p-5 border border-slate-200">
+        <summary class="flex justify-between items-center font-semibold text-slate-900">
+          <span>Do you offer this in Russian?</span>
+          <span class="chev text-purple-600">▼</span>
+        </summary>
+        <p class="mt-3 text-slate-700">Yes. The downloadable glossary is bilingual (English + Russian). For full-Russian agent support, ask for the Russian-language desk when you call SafeBridge.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 px-4 bg-purple-700 text-white">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">Get Your Policy Reviewed Free</h2>
+    <p class="text-xl text-purple-100 mb-8">Send us your declarations page. We'll translate every clause and flag any traps — at no cost.</p>
+    <a href="https://safebridgeinsurance.com/en/contact" class="inline-block bg-white text-purple-700 px-10 py-4 rounded-lg font-bold hover:bg-purple-50 transition shadow-lg">Get Your Policy Reviewed Free</a>
+    <p class="mt-4 text-sm text-purple-100">Or call (315) 871-0833 — Mon-Fri 9am-7pm ET.</p>
+  </div>
+</section>
+
+<footer class="bg-slate-900 text-slate-400 py-12 px-4">
+  <div class="max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <div class="flex items-center gap-2 mb-3">
+          <div class="w-9 h-9 rounded-lg gradient-purple flex items-center justify-center text-white font-bold">TD</div>
+          <span class="font-bold text-white text-lg">TruckPolicy Decoder</span>
+        </div>
+        <p class="text-sm">Decode your commercial truck insurance policy in plain English.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-3">Resources</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#decoder" class="hover:text-purple-400">Term Decoder</a></li>
+          <li><a href="#top-terms" class="hover:text-purple-400">Top Terms</a></li>
+          <li><a href="#traps" class="hover:text-purple-400">Policy Traps</a></li>
+          <li><a href="https://github.com/dmitryborovoy-bot/russian-insurance-glossary/releases" target="_blank" rel="noopener" class="hover:text-purple-400">Glossary PDF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-3">Contact</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="tel:+13158710833" class="hover:text-purple-400">(315) 871-0833</a></li>
+          <li><a href="mailto:info@safebridgeinsurance.com" class="hover:text-purple-400">info@safebridgeinsurance.com</a></li>
+          <li><a href="https://safebridgeinsurance.com/" class="hover:text-purple-400">safebridgeinsurance.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 pt-6 text-sm text-center">
+      <p>&copy; 2026 TruckPolicy Decoder, an educational resource by SafeBridge Insurance. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const TERMS = {
+  bobtail: ["Bobtail Insurance", "Liability coverage that protects you when you're driving your tractor without a trailer attached, typically when you're off-dispatch from your motor carrier. Common requirement when leasing to a carrier."],
+  cargo: ["Cargo Insurance", "Pays for physical loss or damage to the freight you're hauling. Limits typically range from $25,000 to $250,000. Watch for sub-limits on electronics, alcohol, and refrigerated goods."],
+  deductible: ["Deductible", "The amount you pay out of pocket before the insurance company pays a claim. Higher deductibles lower your premium but raise your risk."],
+  ntl: ["Non-Trucking Liability (NTL)", "Covers liability when you drive the truck for non-business reasons — groceries, family trips, weekend errands. Required by most carriers if you're leased on."],
+  ti: ["Trailer Interchange", "Covers physical damage to a trailer you don't own but are pulling under a written interchange agreement. Required for many drop-and-hook operations."],
+  comp: ["Comprehensive", "Physical damage coverage for non-collision losses: fire, theft, vandalism, hail, falling objects, animal strikes, glass."],
+  coll: ["Collision", "Pays for damage to your truck from hitting another vehicle or object — including a single-vehicle rollover."],
+  uim: ["Underinsured Motorist (UIM)", "Pays for your injuries and damages when an at-fault driver has insurance, but not enough to cover everything. Often confused with Uninsured Motorist (UM), which covers no-insurance drivers."],
+  primary: ["Primary Liability", "Federally mandated coverage that pays for bodily injury and property damage you cause to others. Minimum federal limit is $750,000 for general freight, $1M+ for hazmat."],
+  mcs90: ["MCS-90", "An FMCSA endorsement that guarantees the public will be paid for accidents involving for-hire motor carriers, even if a regular policy exclusion would otherwise apply. It's a public-protection backstop, not coverage for you."],
+  reefer: ["Reefer Breakdown", "Covers cargo loss caused by mechanical failure of a refrigeration unit. Often excluded by default — you usually have to ask for it as an endorsement."],
+  stated: ["Stated Value", "An agreed-upon dollar value used to settle physical damage claims. Often less than actual cash value, which means a smaller payout in a total loss."],
+  acv: ["Actual Cash Value (ACV)", "Replacement cost minus depreciation. The default basis for most physical damage settlements."],
+  agreed: ["Agreed Value", "A pre-negotiated value the insurer will pay if your truck is totaled. Higher premium, but no depreciation arguments at claim time."],
+  bi: ["Bodily Injury Liability", "Part of primary liability that pays for medical bills, lost wages, and pain & suffering when you injure someone."],
+  pd: ["Property Damage Liability", "Part of primary liability that pays to repair or replace property — usually another vehicle — that you damage."],
+  general: ["General Liability", "Covers business-related liabilities outside of driving: slip-and-falls at your terminal, advertising injury, completed operations."],
+  occupational: ["Occupational Accident", "Coverage for medical bills and lost income if you, the owner-operator, are injured on the job. Common alternative to workers' comp for 1099 drivers."],
+  med: ["Medical Payments (MedPay)", "Pays small medical bills for you and your passengers regardless of fault. Usually $1,000-$5,000 limit."],
+  pip: ["PIP (Personal Injury Protection)", "Required in no-fault states. Pays medical bills and some lost wages regardless of who caused the accident."],
+  endorsement: ["Endorsement", "A written change to a policy that adds, removes, or modifies coverage. Sometimes called a 'rider'."],
+  rider: ["Rider", "Another word for endorsement — a modification to the standard policy."],
+  exclusion: ["Exclusion", "Something the policy explicitly does not cover. Always read the exclusions section before signing."],
+  declarations: ["Declarations Page", "The cover page of your policy that lists your name, vehicles, drivers, coverages, limits, deductibles, and premium. The 'cheat sheet' of the policy."],
+  loss: ["Loss Payee", "A lender or lessor named on the policy who gets paid first if the truck is totaled. Required by your finance company."],
+  additional: ["Additional Insured", "Another party (like a broker or shipper) added to the policy so they share in the protection. Common shipper requirement."],
+  csl: ["Combined Single Limit (CSL)", "A single liability limit that applies to bodily injury and property damage combined — e.g., $1M CSL covers both pools without separate sub-limits."],
+  split: ["Split Limits", "Liability shown as three numbers (e.g., 250/500/100) — per-person bodily injury, per-accident bodily injury, per-accident property damage."],
+  aggregate: ["Aggregate Limit", "The maximum the policy will pay during the entire policy period, regardless of how many claims occur."],
+  subrogation: ["Subrogation", "After paying your claim, your insurer takes over your right to sue the at-fault party to recover the money."],
+  filing: ["Form E / Form H Filing", "State-specific filings that prove you carry the required liability (Form E) or cargo (Form H) coverage. Required for intrastate authority in many states."],
+  boc3: ["BOC-3", "A federal filing that designates a process agent in every state where you do business. Required for interstate operating authority. Not insurance, but often confused with it."]
+};
+document.getElementById('termSelect').addEventListener('change', function(e) {
+  const v = e.target.value;
+  const out = document.getElementById('termResult');
+  if (!v) { out.classList.add('hidden'); return; }
+  const [title, def] = TERMS[v];
+  document.getElementById('termTitle').textContent = title;
+  document.getElementById('termDef').textContent = def;
+  out.classList.remove('hidden');
+});
+</script>
+</body>
+</html>

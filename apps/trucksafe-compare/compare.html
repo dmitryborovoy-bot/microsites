@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Carrier Comparison Tool — TruckSafe Compare</title>
+<meta name="description" content="Filter and compare 15+ commercial truck insurance carriers by financial strength, telematics support, minimum premium, and best-fit operation type." />
+<link rel="canonical" href="https://trucksafeinsure.org/compare" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: { colors: {
+      'forest': { 900: '#14532d', 800: '#166534', 700: '#15803d', 600: '#16a34a', 50: '#f0fdf4' },
+      'gold': { 700: '#a16207', 600: '#ca8a04', 500: '#eab308', 100: '#fef9c3' }
+    }}}
+  }
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Carrier Comparison Tool",
+  "url": "https://trucksafeinsure.org/compare",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "browserRequirements": "Requires JavaScript",
+  "description": "Interactive tool to filter and compare U.S. commercial truck insurance carriers by features, financial strength, and operation type.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TruckSafe Compare",
+    "parentOrganization": {
+      "@type": "InsuranceAgency",
+      "name": "SafeBridge Insurance Group",
+      "sameAs": "https://www.wikidata.org/wiki/Q139585491"
+    }
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://trucksafeinsure.org/" },
+    { "@type": "ListItem", "position": 2, "name": "Compare Tool", "item": "https://trucksafeinsure.org/compare" }
+  ]
+}
+</script>
+</head>
+
+<body class="bg-forest-50 text-slate-900 font-sans antialiased">
+
+<header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2">
+      <span class="w-9 h-9 rounded-lg bg-forest-700 flex items-center justify-center text-white font-bold">TC</span>
+      <div>
+        <div class="font-bold text-lg leading-tight">TruckSafe<span class="text-forest-700"> Compare</span></div>
+        <div class="text-xs text-slate-500 leading-tight">Independent carrier rankings</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-5 text-sm font-medium">
+      <a href="/" class="hover:text-forest-700">Home</a>
+      <a href="/compare.html" class="text-forest-700 font-bold">Compare</a>
+      <a href="/carriers.html" class="hover:text-forest-700">Carriers</a>
+      <a href="/glossary.html" class="hover:text-forest-700">Glossary</a>
+      <a href="/methodology.html" class="hover:text-forest-700">Methodology</a>
+    </nav>
+    <span class="text-xs px-2 py-1 bg-forest-50 text-forest-700 rounded font-semibold border border-forest-700">EN</span>
+  </div>
+</header>
+
+<section class="bg-forest-700 text-white py-12">
+  <div class="max-w-6xl mx-auto px-4">
+    <nav class="text-sm text-forest-50 opacity-75 mb-3"><a href="/" class="hover:text-gold-500">Home</a> / Compare Tool</nav>
+    <h1 class="text-3xl md:text-5xl font-bold mb-3">Carrier Comparison Tool</h1>
+    <p class="text-lg text-forest-50 max-w-2xl">Filter 15 carriers by features that matter for your operation. Click headers to sort.</p>
+  </div>
+</section>
+
+<section class="py-10">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Filters -->
+    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 mb-6">
+      <h2 class="font-bold text-lg mb-4">Filter carriers</h2>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div>
+          <label class="text-xs font-semibold text-slate-600 uppercase">Operation type</label>
+          <select id="filterType" class="w-full mt-1 px-3 py-2 border border-slate-300 rounded-lg text-sm">
+            <option value="">All operations</option>
+            <option value="owner-operator">Owner-operator (1 truck)</option>
+            <option value="small-fleet">Small fleet (2-10)</option>
+            <option value="mid-fleet">Mid fleet (10-50)</option>
+            <option value="large-fleet">Large fleet (50+)</option>
+            <option value="specialty">Specialty (auto haul, hazmat)</option>
+          </select>
+        </div>
+        <div>
+          <label class="text-xs font-semibold text-slate-600 uppercase">AM Best minimum</label>
+          <select id="filterAmBest" class="w-full mt-1 px-3 py-2 border border-slate-300 rounded-lg text-sm">
+            <option value="">Any rating</option>
+            <option value="A++">A++ (Superior)</option>
+            <option value="A+">A+ or better</option>
+            <option value="A">A or better</option>
+            <option value="A-">A- or better</option>
+          </select>
+        </div>
+        <div>
+          <label class="text-xs font-semibold text-slate-600 uppercase">Telematics required?</label>
+          <select id="filterTelematics" class="w-full mt-1 px-3 py-2 border border-slate-300 rounded-lg text-sm">
+            <option value="">Either</option>
+            <option value="required">Required</option>
+            <option value="optional">Optional / discount</option>
+            <option value="no">Not used</option>
+          </select>
+        </div>
+        <div>
+          <label class="text-xs font-semibold text-slate-600 uppercase">Max premium</label>
+          <select id="filterPremium" class="w-full mt-1 px-3 py-2 border border-slate-300 rounded-lg text-sm">
+            <option value="">No limit</option>
+            <option value="6000">Under $6,000</option>
+            <option value="9000">Under $9,000</option>
+            <option value="12000">Under $12,000</option>
+          </select>
+        </div>
+      </div>
+      <div class="mt-4 flex justify-between items-center">
+        <span id="resultCount" class="text-sm text-slate-600">Showing 15 of 15 carriers</span>
+        <button id="resetFilters" class="text-sm text-forest-700 hover:underline">Reset filters</button>
+      </div>
+    </div>
+
+    <!-- Comparison cards -->
+    <div id="carrierGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+    <!-- CTA -->
+    <div class="bg-forest-900 text-white rounded-2xl p-8 mt-12 text-center">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2">Found a carrier that fits?</h2>
+      <p class="text-forest-50 mb-6">SafeBridge can shop your account across these carriers and bring you a real binder.</p>
+      <a href="https://safebridgeinsurance.com/en/quote" class="inline-block bg-gold-600 hover:bg-gold-700 text-white font-bold px-8 py-4 rounded-lg">Get a Quote</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="bg-forest-900 text-forest-50 py-12 mt-12">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
+    <div>
+      <div class="flex items-center gap-2 mb-3">
+        <span class="w-8 h-8 rounded-lg bg-gold-600 flex items-center justify-center text-forest-900 font-bold">TC</span>
+        <span class="font-bold text-lg">TruckSafe Compare</span>
+      </div>
+      <p class="text-sm opacity-75">Independent carrier rankings.</p>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Pages</h4>
+      <ul class="text-sm space-y-1 opacity-75">
+        <li><a href="/" class="hover:text-gold-500">Home</a></li>
+        <li><a href="/compare.html" class="hover:text-gold-500">Compare</a></li>
+        <li><a href="/carriers.html" class="hover:text-gold-500">Carriers</a></li>
+        <li><a href="/glossary.html" class="hover:text-gold-500">Glossary</a></li>
+        <li><a href="/methodology.html" class="hover:text-gold-500">Methodology</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Contact</h4>
+      <p class="text-sm opacity-75">(315) 871-0833</p>
+      <p class="text-sm opacity-75">info@safebridgeinsurance.com</p>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Sister sites</h4>
+      <p class="text-sm opacity-75"><a href="https://insurance.truckernavi.com" class="hover:text-gold-500">Sister site: TruckSafe Insurance</a></p>
+      <p class="text-sm opacity-75"><a href="https://safebridgeinsurance.com" class="hover:text-gold-500">About SafeBridge</a></p>
+    </div>
+  </div>
+  <div class="text-center text-sm opacity-60 mt-8">© 2026 TruckSafe Compare</div>
+</footer>
+
+<script>
+const carriers = [
+  { id: 'great-west', name: 'Great West Casualty', amBest: 'A+', amBestRank: 4, score: 9.4, premium: 8000, telematics: 'optional', best: 'Established long-haul fleets', types: ['mid-fleet','large-fleet'], color: 'forest' },
+  { id: 'sentry', name: 'Sentry Insurance', amBest: 'A+', amBestRank: 4, score: 9.2, premium: 10000, telematics: 'optional', best: 'Mid-size fleets, fleet safety culture', types: ['mid-fleet','large-fleet'], color: 'forest' },
+  { id: 'progressive', name: 'Progressive Commercial', amBest: 'A+', amBestRank: 4, score: 9.0, premium: 5500, telematics: 'optional', best: 'New authority, owner-operators', types: ['owner-operator','small-fleet'], color: 'forest' },
+  { id: 'canal', name: 'Canal Insurance', amBest: 'A', amBestRank: 3, score: 8.7, premium: 9500, telematics: 'no', best: 'Long-haul, hard-to-place risks', types: ['mid-fleet','specialty'], color: 'gold' },
+  { id: 'lancer', name: 'Lancer Insurance', amBest: 'A', amBestRank: 3, score: 8.6, premium: 11000, telematics: 'optional', best: 'Specialty cargo, passenger transport', types: ['specialty','mid-fleet'], color: 'gold' },
+  { id: 'crum-forster', name: 'Crum & Forster', amBest: 'A', amBestRank: 3, score: 8.5, premium: 15000, telematics: 'optional', best: 'Large commercial fleets', types: ['large-fleet'], color: 'gold' },
+  { id: 'marquee', name: 'Marquee Insurance Group', amBest: 'A-', amBestRank: 2, score: 8.4, premium: 8500, telematics: 'optional', best: 'Mid-fleets, regional ops', types: ['small-fleet','mid-fleet'], color: 'gold' },
+  { id: 'falls-lake', name: 'Falls Lake Insurance', amBest: 'A', amBestRank: 3, score: 8.2, premium: 10000, telematics: 'no', best: 'E&S market, niche risks', types: ['specialty'], color: 'gold' },
+  { id: 'forward-air', name: 'Forward Air Insurance', amBest: 'A-', amBestRank: 2, score: 8.1, premium: 12000, telematics: 'optional', best: 'Expedited, time-critical freight', types: ['specialty','mid-fleet'], color: 'gold' },
+  { id: 'biberk', name: 'BiBerk (Berkshire)', amBest: 'A++', amBestRank: 5, score: 8.0, premium: 3800, telematics: 'no', best: 'Small biz, instant online quotes', types: ['owner-operator','small-fleet'], color: 'forest' },
+  { id: 'nirvana', name: 'Nirvana Insurance', amBest: 'A', amBestRank: 3, score: 7.9, premium: 7500, telematics: 'required', best: 'Tech-forward fleets, telematics-first', types: ['small-fleet','mid-fleet'], color: 'gold' },
+  { id: 'cover-whale', name: 'Cover Whale', amBest: 'A-', amBestRank: 2, score: 7.7, premium: 6000, telematics: 'required', best: 'New ventures, owner-ops', types: ['owner-operator','small-fleet'], color: 'gold' },
+  { id: 'bline', name: 'BLine Insurance', amBest: 'A-', amBestRank: 2, score: 7.6, premium: 11500, telematics: 'optional', best: 'Auto haulers, car carriers', types: ['specialty'], color: 'gold' },
+  { id: 'star', name: 'Star Insurance Company', amBest: 'A-', amBestRank: 2, score: 7.4, premium: 9800, telematics: 'no', best: 'Specialty E&S placements', types: ['specialty'], color: 'gold' },
+  { id: 'nautilus', name: 'Nautilus Insurance Group', amBest: 'A+', amBestRank: 4, score: 7.3, premium: 7200, telematics: 'no', best: 'Surplus lines, GL focus', types: ['specialty','small-fleet'], color: 'forest' }
+];
+
+const amBestRankMap = { 'A++': 5, 'A+': 4, 'A': 3, 'A-': 2 };
+
+function render() {
+  const type = document.getElementById('filterType').value;
+  const amBest = document.getElementById('filterAmBest').value;
+  const tele = document.getElementById('filterTelematics').value;
+  const prem = parseInt(document.getElementById('filterPremium').value || '0');
+
+  const filtered = carriers.filter(c => {
+    if (type && !c.types.includes(type)) return false;
+    if (amBest && c.amBestRank < amBestRankMap[amBest]) return false;
+    if (tele && c.telematics !== tele) return false;
+    if (prem && c.premium > prem) return false;
+    return true;
+  });
+
+  document.getElementById('resultCount').textContent = `Showing ${filtered.length} of ${carriers.length} carriers`;
+
+  const grid = document.getElementById('carrierGrid');
+  if (filtered.length === 0) {
+    grid.innerHTML = '<div class="col-span-full bg-white p-10 rounded-xl text-center text-slate-600 border border-slate-200">No carriers match all selected filters. Try loosening the criteria.</div>';
+    return;
+  }
+
+  grid.innerHTML = filtered.map(c => `
+    <div class="bg-white rounded-xl border border-slate-200 hover:border-forest-700 hover:shadow-md transition p-5">
+      <div class="flex justify-between items-start mb-3">
+        <div>
+          <h3 class="font-bold text-lg">${c.name}</h3>
+          <span class="text-xs px-2 py-0.5 rounded ${c.color === 'gold' ? 'bg-gold-100 text-gold-700' : 'bg-forest-50 text-forest-700'}">${c.amBest} (AM Best)</span>
+        </div>
+        <div class="text-right">
+          <div class="text-2xl font-bold text-forest-700">${c.score}</div>
+          <div class="text-xs text-slate-500">score</div>
+        </div>
+      </div>
+      <div class="space-y-2 text-sm">
+        <div class="flex justify-between"><span class="text-slate-500">Best for:</span><span class="font-medium text-right">${c.best}</span></div>
+        <div class="flex justify-between"><span class="text-slate-500">Min premium:</span><span class="font-semibold">$${c.premium.toLocaleString()}/yr</span></div>
+        <div class="flex justify-between"><span class="text-slate-500">Telematics:</span><span class="capitalize">${c.telematics}</span></div>
+      </div>
+      <a href="/carriers.html#${c.id}" class="block mt-4 text-center text-sm text-forest-700 hover:text-forest-900 font-semibold">View full profile →</a>
+    </div>
+  `).join('');
+}
+
+document.querySelectorAll('select').forEach(s => s.addEventListener('change', render));
+document.getElementById('resetFilters').addEventListener('click', () => {
+  document.querySelectorAll('select').forEach(s => s.value = '');
+  render();
+});
+render();
+</script>
+
+</body>
+</html>
